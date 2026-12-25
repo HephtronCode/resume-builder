@@ -60,7 +60,8 @@ button, a { font: inherit; }
 .skip-link { position: fixed; top: 8px; left: 8px; z-index: 100; transform: translateY(-150%); background: var(--ink); color: #fff; padding: 10px 14px; border-radius: 8px; text-decoration: none; }
 .skip-link:focus { transform: translateY(0); }
 
-.site-header { position: sticky; top: 0; z-index: 40; background: rgba(243, 241, 234, 0.92); border-bottom: 1px solid transparent; backdrop-filter: blur(14px); }
+.site-header { position: sticky; top: 0; z-index: 80; background: rgba(243, 241, 234, 0.92); border-bottom: 1px solid transparent; backdrop-filter: blur(14px); }
+[data-theme="dark"] .site-header { background: rgba(23, 25, 21, 0.92); }
 .header-inner { max-width: 1180px; height: 72px; margin: 0 auto; padding: 0 32px; display: flex; align-items: center; justify-content: space-between; }
 .brand { font-size: 20px; font-weight: 700; letter-spacing: -0.04em; text-decoration: none; }
 .brand span { color: var(--green); }
@@ -209,7 +210,11 @@ button, a { font: inherit; }
   .header-inner { height: 64px; padding: 0 16px; }
   .nav-toggle { display: block; }
   .nav-links { display: none; }
-  .nav-links.open { display: flex; position: fixed; inset: 64px 12px 12px; z-index: 40; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 8px; min-height: 320px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow-y: auto; }
+  body.nav-open { overflow: hidden; }
+  .nav-links.open { display: flex; position: fixed; inset: 64px 12px 12px; z-index: 90; width: auto; height: calc(100dvh - 76px); min-height: 0; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 6px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 24px 60px rgba(27, 29, 26, 0.24); overflow-y: auto; }
+  .nav-links.open::before { content: "Navigate"; display: block; margin: 2px 12px 8px; color: var(--muted); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+  .nav-links.open a { min-height: 52px; display: flex; align-items: center; padding: 12px 14px; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .nav-links.open .nav-contact { min-height: 48px; justify-content: center; margin-top: auto; border-bottom: 0; }
   .nav-links li { width: 100%; }
   .nav-links a { display: block; padding: 12px; }
   .nav-links .nav-contact { margin-top: 8px; text-align: center; }

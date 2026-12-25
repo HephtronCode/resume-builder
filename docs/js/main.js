@@ -61,12 +61,14 @@
 
   function close(returnFocus) {
     links.classList.remove('open');
+    document.body.classList.remove('nav-open');
     button.setAttribute('aria-expanded', 'false');
     if (returnFocus) button.focus();
   }
 
   button.addEventListener('click', function () {
     const open = links.classList.toggle('open');
+    document.body.classList.toggle('nav-open', open);
     button.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 
