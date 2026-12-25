@@ -12,10 +12,10 @@ LinkedIn: linkedin.com/in/babatunde-yahaya
 GitHub: github.com/HephtronCode
 
 ## PROFESSIONAL SUMMARY (bridge positioning, ops-first)
-Customer Operations leader with 14+ years across fintech and telecommunications, progressing from frontline support into quality assurance, team supervision, and team leadership. Leads 30+ Customer Success Associates at Nomba and coordinates 100+ daily escalations against defined service targets. Combines people leadership with practical software, data, and AI automation skills to improve support workflows, reporting, and operational decisions.
+Customer Operations leader with 12+ years across fintech and telecommunications, progressing from frontline support into quality assurance, team supervision, and team leadership. Leads 30+ Customer Success Associates at Nomba and coordinates 100+ daily escalations against defined service targets. Combines people leadership with practical software, data, and AI automation skills to improve support workflows, reporting, and operational decisions.
 
 Short variant (NA):
-Customer Operations leader with 14+ years across fintech and telecommunications. Leads 30+ associates and coordinates 100+ daily escalations at Nomba, combining team leadership with software, data analytics, and AI automation to improve support operations.
+Customer Operations leader with 12+ years across fintech and telecommunications. Leads 30+ associates and coordinates 100+ daily escalations at Nomba, combining team leadership with software, data analytics, and AI automation to improve support operations.
 
 ## PROFESSIONAL EXPERIENCE
 
