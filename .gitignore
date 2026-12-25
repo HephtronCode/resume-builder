@@ -9,3 +9,4 @@ __pycache__/
 # Generated resume PDFs
 /*.pdf
 /site/cv/*.pdf
+/docs/cv/*.pdf
