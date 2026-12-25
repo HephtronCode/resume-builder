@@ -209,7 +209,7 @@ button, a { font: inherit; }
   .header-inner { height: 64px; padding: 0 16px; }
   .nav-toggle { display: block; }
   .nav-links { display: none; }
-  .nav-links.open { display: flex; position: fixed; inset: 64px 12px 12px; z-index: 40; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+  .nav-links.open { display: flex; position: fixed; inset: 64px 12px 12px; z-index: 40; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 8px; min-height: 320px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow-y: auto; }
   .nav-links li { width: 100%; }
   .nav-links a { display: block; padding: 12px; }
   .nav-links .nav-contact { margin-top: 8px; text-align: center; }
