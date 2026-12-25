@@ -285,8 +285,10 @@ def build_all():
 
     # ── North American ATS (serif, navy, US Letter) ──
     def build_north_american(S):
-        S["name"] = ParagraphStyle("na_name", parent=S["name"], fontSize=21, leading=25)
-        S["section"] = ParagraphStyle("na_section", parent=S["section"], fontSize=10.5)
+        S["name"] = ParagraphStyle("na_name", parent=S["name"], fontSize=20, leading=23)
+        S["section"] = ParagraphStyle("na_section", parent=S["section"], fontSize=10)
+        S["body"] = ParagraphStyle("na_body", parent=S["body"], fontSize=9.2, leading=12.2)
+        S["bullet"] = ParagraphStyle("na_bullet", parent=S["bullet"], fontSize=9.2, leading=12.2)
         out = ROOT / "Babatunde_Yahaya_Resume_North_American.pdf"
         doc = SimpleDocTemplate(
             str(out), pagesize=LETTER,
@@ -341,8 +343,9 @@ def build_all():
 
         edu = [P(f"{education['degree']} — {education['school']}", S["body"])]
         section(story, S, "EDUCATION", edu, NAVY)
-        certs = [P(f"<b>{c['category']}:</b>{NB}{c['items']}", S["body"]) for c in certifications]
-        section(story, S, "CERTIFICATIONS", certs, NAVY)
+        certs = [P(f"<b>{c['category']}:</b>{NB}{c['items']}", S["body"])
+                 for c in certifications if c["category"] != "Membership"]
+        section(story, S, "CERTIFICATIONS & PROFESSIONAL DEVELOPMENT", certs, NAVY)
 
         doc.build(story)
         print(f"wrote {out}")

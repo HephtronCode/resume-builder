@@ -1,6 +1,6 @@
 person:
   name: "Babatunde Yahaya"
-  headline: "Customer Operations Leader · Customer Success · AI & Automation · Data"
+  headline: "Customer Operations Leader | Fintech | AI enabled process improvement"
   location: "Lagos, Nigeria"
   phone: "+234 912 493 0349"
   email: "babatunde.bakr@gmail.com"
@@ -8,9 +8,9 @@ person:
   github: "github.com/HephtronCode"
 
 summary:
-  long: "Customer Operations leader with 13+ years across fintech and telecommunications, progressing from frontline customer support into quality assurance, team supervision, and assistant team leadership. Currently leads 30+ Customer Success Associates at Nomba, a Nigerian fintech, coordinating 100+ daily escalations against strict SLA targets. Bridges operations and technology: builds agentic AI workflows and automations, develops software in JavaScript/Python, and turns operational data into decisions with SQL, Tableau, and Looker. Trusted to work across Engineering, Compliance, Fraud, Data, banks, and financial institutions to resolve what frontline teams cannot."
-  short: "Customer Operations leader with 13+ years in fintech and telecommunications. Leads 30+ associates and 100+ daily escalations at Nomba while applying AI automation, data analytics, and software development to improve SLA performance, escalation governance, and operational reporting."
-  na: "Customer Operations leader with 13+ years in fintech and telecommunications. Lead 30+ associates and coordinate 100+ daily escalations at Nomba, exceeding SLA targets three consecutive quarters. Bridge operations and technology with agentic AI workflows, Python/SQL analytics (Tableau, Looker), and JavaScript development to improve SLA performance, escalation governance, and operational reporting."
+  long: "Customer Operations leader with 14+ years across fintech and telecommunications, progressing from frontline support into quality assurance, team supervision, and team leadership. Leads 30+ Customer Success Associates at Nomba and coordinates 100+ daily escalations against defined service targets. Combines people leadership with practical software, data, and AI automation skills to improve support workflows, reporting, and operational decisions."
+  short: "Customer Operations leader with 14+ years across fintech and telecommunications. Leads 30+ associates and coordinates 100+ daily escalations at Nomba, combining team leadership with software, data analytics, and AI automation to improve support operations."
+  na: "Customer Operations leader with 14+ years across fintech and telecommunications. Lead 30+ associates and coordinate 100+ daily escalations at Nomba. Combine team leadership with TypeScript, React, Firebase, Python, SQL, and AI automation to build tools for training, workforce scheduling, and operational reporting."
 
 experience:
   - org: "Nomba"
@@ -53,7 +53,6 @@ experience:
       - "Onboarded new customers, demonstrated platform features, and coordinated with internal teams to resolve complex issues."
       - "Maintained ownership and clear communication throughout resolution, escalating sensitive issues appropriately."
   - org: "Newedge Financials"
-    org_detail: "Nigeria"
     location: "Nigeria"
     role: "Quality Control Specialist"
     dates: "Jan 2020 – Aug 2021"
@@ -72,7 +71,6 @@ experience:
       - "Achieved a 95% first-contact resolution rate across 18 months and contributed to a 25% reduction in repeat contacts through proactive follow-up."
       - "Resolved inbound and outbound support issues with accurate interaction records and cross-department collaboration."
   - org: "Gemstone Limited"
-    org_detail: "Federal Capital Territory, Nigeria"
     location: "Federal Capital Territory, Nigeria"
     role: "Operations Officer"
     dates: "Jan 2012 – Oct 2014"
@@ -80,27 +78,27 @@ experience:
       - "Supported daily operational workflows, analysed and improved processes for efficiency, and delivered administrative and special-project support."
 
 skills:
-  - category: "AI & Automation"
-    items: "Agentic AI workflows (OpenCode, Antigravity, Codex, Claude Code), prompt & context engineering, LLM-based workflow automation, AI-assisted development and debugging, knowledge-management automation"
-  - category: "Data"
-    items: "SQL, Python, ETL & data cleaning, data modelling, KPI reporting, Tableau, Google Looker, operational analytics"
-  - category: "Software"
-    items: "JavaScript, Python, Node.js, Express.js, React, MongoDB (MERN), REST APIs, Git & GitHub"
   - category: "Customer Operations"
-    items: "Team leadership, workforce planning, SLA management, escalation governance, quality assurance, coaching & onboarding, knowledge management, stakeholder management"
-  - category: "Tools"
+    items: "Team leadership, workforce planning, live coverage, SLA management, escalation governance, quality assurance, coaching & onboarding, knowledge management"
+  - category: "Software & Platforms"
+    items: "TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Progressive Web Apps, Node.js, Express, REST APIs, Firebase, Firestore, SQLite, MongoDB, GitHub Actions"
+  - category: "Data & Reporting"
+    items: "SQL, Python, ETL & data cleaning, data modelling, KPI reporting, Tableau, Google Looker, operational analytics"
+  - category: "AI & Automation"
+    items: "AI assisted development, LLM workflows, prompt & context engineering, AI extraction with human review, knowledge management automation"
+  - category: "Operations Tools"
     items: "Zoho Desk, Zendesk, Salesforce CRM, 3CX, Slack, Notion, Google Workspace"
 
 projects:
-  - name: "Ori — AI Agent Orchestration Framework"
-    tags: "Agentic AI · Orchestration · Context engineering"
-    desc: "A tool-agnostic framework that coordinates multiple AI coding agents through structured instructions, project rules, skills, and context management — for reliable multi-agent development across local and cloud models."
-  - name: "Customer Success Analytics"
-    tags: "Python · SQL · Tableau · Looker"
-    desc: "Turns customer-service data — ticket volumes, resolution performance, SLA behaviour, escalations — into analysis-ready datasets and dashboards for operational decisions."
-  - name: "Student Management API"
-    tags: "Node.js · Express · REST API"
-    desc: "Backend REST API with full CRUD operations, structured API design, and Git-based source control."
+  - name: "Learning App"
+    tags: "PWA · React 19 · TypeScript · Firebase · Firestore"
+    desc: "Built an installable internal platform combining a structured SOP knowledge base, sequenced onboarding courses, assessed learning, and staff performance reviews. Added access controls by role, audit history, import and export workflows, offline caching, automated tests, and CI/CD deployment; designed around Firebase Spark tier limits."
+  - name: "Scheduling App"
+    tags: "PWA · React 19 · TypeScript · Express · Firebase"
+    desc: "Built a workforce scheduling and live coverage workspace for five support units and up to 55 team members and admins. Unified versioned rosters, shift swaps, leave, breaks, and workload reporting with access controls by role, audit logs, delta sync, and 193 automated unit and end to end tests."
+  - name: "Work Journal and Promise Ledger"
+    tags: "Next.js 16 · React 19 · TypeScript · SQLite · Gemini"
+    desc: "Built a journal and accountability app designed for local storage, with searchable notes, work reports, and a commitments ledger. AI extracts candidate commitments from meeting notes for human review; SQLite remains the source of truth with local exports and atomic backups."
 
 education:
   degree: "B.Sc. Geography"
@@ -114,10 +112,14 @@ certifications:
   - category: "AI & Automation"
     items: "AI Dev Tools Zoomcamp · Claude Code for Non-Programmers · No-Code/Low-Code AI Automation Bootcamp"
   - category: "Analytics & Cloud"
-    items: "Coursera — Introduction to Data Analytics · Introduction to Cloud Computing · Excel Essential Training"
+    items: "Coursera — Introduction to Data Analytics · Introduction to Cloud Computing · Excel Essential Training · ALX — Certificate of Completion for Data Engineering — Aug 2026"
+  - category: "Software Development"
+    items: "TS Academy — Software Development — Jan 2026 to Jun 2026"
+  - category: "AI & LLM"
+    items: "Cyberiad Labs — Introduction to AI and LLMs — Issued Oct 2026 · Credential ID CYB-MWEHPT4DM4EQ"
   - category: "Membership"
     items: "AI Accelerator Institute"
 
-na_competencies: "Customer Operations Leadership · Customer Success Management · SLA & Escalation Management · Quality Assurance · Workforce Planning · Coaching & Onboarding · Operational Reporting · Tableau · Google Looker · SQL · Python · Agentic AI & LLM Workflows · Process Automation · Zoho Desk · Zendesk · Salesforce CRM · Node.js · React · Git/GitHub · Fintech Operations"
+na_competencies: "Customer Operations Leadership · Workforce Planning · SLA & Escalation Management · Quality Assurance · Coaching & Onboarding · React · TypeScript · Next.js · Firebase · Firestore · Node.js · Express · SQLite · SQL · Python · PWA Development · AI Workflow Design · Tableau · Google Looker · Fintech Operations"
 
 languages: "English (full professional proficiency). Open to remote work and relocation."

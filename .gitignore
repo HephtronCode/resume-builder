@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+
+# Generated resume PDFs
+/*.pdf
+/site/cv/*.pdf

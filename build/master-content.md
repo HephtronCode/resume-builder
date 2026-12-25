@@ -4,7 +4,7 @@
 
 ## HEADER
 BABATUNDE YAHAYA
-Headline: Customer Operations Leader | Customer Success · AI & Automation · Data
+Headline: Customer Operations Leader | Fintech | AI enabled process improvement
 Location: Lagos, Nigeria
 Phone: +234 912 493 0349
 Email: babatunde.bakr@gmail.com
@@ -12,17 +12,10 @@ LinkedIn: linkedin.com/in/babatunde-yahaya
 GitHub: github.com/HephtronCode
 
 ## PROFESSIONAL SUMMARY (bridge positioning, ops-first)
-Customer Operations leader with 13+ years across fintech and telecommunications, progressing from frontline
-customer support into quality assurance, team supervision, and assistant team leadership. Currently leads 30+
-Customer Success Associates at Nomba, a Nigerian fintech, coordinating 100+ daily escalations against strict SLA
-targets. Bridges operations and technology: builds agentic AI workflows and automations, develops software in
-JavaScript/Python, and turns operational data into decisions with SQL, Tableau, and Looker. Trusted to work across
-Engineering, Compliance, Fraud, Data, banks, and financial institutions to resolve what frontline teams cannot.
+Customer Operations leader with 14+ years across fintech and telecommunications, progressing from frontline support into quality assurance, team supervision, and team leadership. Leads 30+ Customer Success Associates at Nomba and coordinates 100+ daily escalations against defined service targets. Combines people leadership with practical software, data, and AI automation skills to improve support workflows, reporting, and operational decisions.
 
 Short variant (NA):
-Customer Operations leader with 13+ years in fintech and telecommunications. Leads 30+ associates and 100+ daily
-escalations at Nomba while applying AI automation, data analytics, and software development to improve SLA
-performance, escalation governance, and operational reporting.
+Customer Operations leader with 14+ years across fintech and telecommunications. Leads 30+ associates and coordinates 100+ daily escalations at Nomba, combining team leadership with software, data analytics, and AI automation to improve support operations.
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -68,21 +61,21 @@ performance, escalation governance, and operational reporting.
 - Supported daily operational workflows, analysed and improved processes for efficiency, and delivered administrative and special-project support.
 
 ## TECHNICAL SKILLS (the bridge)
-- AI & Automation: Agentic AI workflows (OpenCode, Google Antigravity, Codex, Claude Code), prompt & context engineering, LLM-based workflow automation, AI-assisted development and debugging, knowledge management automation.
-- Data: SQL, Python, ETL & data cleaning, data modelling, KPI reporting, Tableau, Google Looker, operational analytics.
-- Software: JavaScript, Python, Node.js, Express.js, React, MongoDB (MERN), REST APIs, Git/GitHub.
-- Customer Operations: Team leadership, workforce planning, SLA management, escalation governance, quality assurance, coaching & onboarding, knowledge management, stakeholder management.
-- Tools: Zoho Desk, Zendesk, Salesforce CRM, 3CX, Slack, Notion, Google Workspace.
+- Customer Operations: Team leadership, workforce planning, live coverage, SLA management, escalation governance, quality assurance, coaching & onboarding, knowledge management.
+- Software & Platforms: TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Firebase, Firestore, SQLite, MongoDB, GitHub Actions.
+- Data & Reporting: SQL, Python, ETL & data cleaning, data modelling, KPI reporting, Tableau, Google Looker, operational analytics.
+- AI & Automation: AI assisted development, LLM workflows, prompt & context engineering, AI extraction with human review, knowledge management automation.
+- Operations Tools: Zoho Desk, Zoho Learn, Zendesk, Salesforce CRM, 3CX, Slack, Notion, Google Workspace.
 
 ## PROJECTS
-**Ori — AI Agent Orchestration Framework** (personal project)
-Tool-agnostic framework coordinating multiple AI coding agents: structured agent instructions, project rules, skills, and context management for reliable multi-agent software development across local and cloud models.
+**Learning App**
+Built an installable React and TypeScript PWA combining a structured SOP knowledge base, sequenced onboarding, assessed learning, and staff performance reviews. Includes access controls by role, audit history, import and export workflows, offline caching, automated tests, and CI/CD deployment designed around Firebase Spark tier limits.
 
-**Customer Success Analytics**
-Python/SQL project transforming customer service data — ticket volumes, resolution performance, SLA behaviour, escalations — into analysis-ready datasets and Tableau/Looker dashboards for operational decision-making.
+**Scheduling App**
+Built a workforce scheduling and live coverage workspace for five support units and up to 55 team members and admins. Unified versioned rosters, shift swaps, leave, breaks, and workload reporting with access controls by role, audit logs, delta sync, and 193 automated unit and end to end tests.
 
-**Student Management API**
-Node.js/Express REST API with full CRUD, structured API design, and Git-based source control.
+**Work Journal and Promise Ledger**
+Built a journal and commitments tracker designed for local storage, with searchable notes, work reports, and a commitments ledger. AI extracts candidate commitments from meeting notes for human review; SQLite stays the source of truth with local exports and atomic backups.
 
 ## EDUCATION
 Bayero University, Kano — Bachelor's Degree in Geography (Nigeria)
@@ -91,7 +84,10 @@ Bayero University, Kano — Bachelor's Degree in Geography (Nigeria)
 - ALX: Data Engineering · Data Analytics · AI for Developers II · AI Starter Kit · Professional Foundations
 - Power Learn Project: Full Stack Software Development (MERN)
 - AI Dev Tools Zoomcamp · Claude Code for Non-Programmers · No-Code/Low-Code AI Automation Bootcamp · Frontend Masters learning path
-- Coursera: Introduction to Cloud Computing · Introduction to Data Analytics
+- Coursera: Introduction to Cloud Computing · Introduction to Data Analytics · Excel Essential Training
+- ALX: Certificate of Completion for Data Engineering — Aug 2026
+- TS Academy: Software Development — Jan 2026 to Jun 2026
+- Cyberiad Labs: Introduction to AI and LLMs — Issued Oct 2026 · Credential ID CYB-MWEHPT4DM4EQ
 - LinkedIn: Emotional Intelligence · Critical Thinking · Excel Essential Training
 - Member, AI Accelerator Institute
 
